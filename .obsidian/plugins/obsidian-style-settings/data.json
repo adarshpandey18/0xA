@@ -12,7 +12,9 @@
   "encore-settings@@encore-bright-accent": true,
   "shiba-theme-settings@@shiba-colors-theme-dark": "pure-dark",
   "shiba-theme-settings@@shiba-accent-style": true,
-  "shiba-theme-settings@@shiba-accent-colors": "accent-yellow",
+  "shiba-theme-settings@@shiba-accent-colors": "accent-red",
   "shiba-theme-settings@@shib-custom-vault-folder-toggle-options": "shib-custom-vault-folder-folder-icon",
-  "shiba-theme-settings@@shib-layout-select": "shib-default-layout"
+  "shiba-theme-settings@@shib-layout-select": "shib-default-layout",
+  "shiba-theme-settings@@translucent-pane-style-settings": "shib-setting-default-frosted-glass",
+  "shiba-theme-settings@@panel-page-opacity": 0.2
 }

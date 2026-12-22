@@ -1,8 +1,9 @@
 {
-  "cssTheme": "",
+  "cssTheme": "Shiba Inu",
   "enabledCssSnippets": [
     "Image-Align"
   ],
   "theme": "system",
-  "accentColor": ""
+  "accentColor": "",
+  "showRibbon": true
 }

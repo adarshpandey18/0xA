@@ -1,4 +1,3 @@
-# JUnit 
 
 - JUnit is a framework for **writing** & **running tests** in Java.
 
@@ -65,7 +64,6 @@
             <version>5.11.0</version>
             <scope>test</scope>
         </dependency>
-
     </dependencies>
 
 </project>
@@ -298,39 +296,50 @@ Test 2
 After All Executed
 ```
 ---
-## TestInstance Behavior
-In JUnit 5, a new instance of the test class is created for each test method by default. This means that if you have multiple test methods in a test class, JUnit will instantiate the test class once for each method before running that method for that reason the `@BeforeAll` and `@AfterAll`  methods are declared static and they are called once before the instance of test class is created.  
+## Test Instance Lifecycle
 
-In order to change the behaveious or TestInstance we use `@TestInstance()` annotation.
+By default, JUnit 5 creates a **new test class instance for every test method** (`PER_METHOD`).
 
-- `@TestInstance(TestInstance.Lifecycle.PER_METHOD)` : It is default behavior. For every test method the instance is getting created.
+- `@BeforeAll` and `@AfterAll` execute once per test class.
+    
+- By default, these methods must be `static` because they execute without a test class instance.
+    
 
-- `@TestInstance(TestInstance.Lifecycle.PER_CLASS)` : Multiple instance are not created. ***No need to use static methods for `@BeforeAll` & `@AfterAll` as now instance is not getting created for every test method.***
+### Test Instance Lifecycle Options
+
+- `PER_METHOD` **(Default):** A new test class instance is created for every test method.
+    
+- `PER_CLASS`**:** Only one test class instance is created and shared across all test methods. `@BeforeAll` and `@AfterAll` do not need to be static.
+    
+
+### Example
 
 ```java
 @TestInstance(TestInstance.Lifecycle.PER_CLASS)
 public class Annotations {
-  @BeforeAll
-  void beforeAll(){
-      System.out.println("Before All Executed");
-  }
 
-  @Test
-  void sampleTest1() {
-      System.out.println("Test 1");
-  }
+    @BeforeAll
+    void beforeAll() {
+        System.out.println("Before All Executed");
+    }
 
-  @Test
-  void sampleTest2() {
-      System.out.println("Test 2");
-  }
+    @Test
+    void sampleTest1() {
+        System.out.println("Test 1");
+    }
 
-  @AfterAll
-  void afterAll() {
-      System.out.println("After All Executed");
-  }
+    @Test
+    void sampleTest2() {
+        System.out.println("Test 2");
+    }
+
+    @AfterAll
+    void afterAll() {
+        System.out.println("After All Executed");
+    }
 }
 ```
+
 
 ---
 #Testing

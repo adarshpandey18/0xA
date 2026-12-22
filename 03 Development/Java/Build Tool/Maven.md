@@ -1,4 +1,3 @@
-# Maven
 
 Maven is a powerful **project management tool** used primarily for Java-based applications. It helps with project builds, dependency management, and other tasks such as version control, plugins, and external library integration.
 
