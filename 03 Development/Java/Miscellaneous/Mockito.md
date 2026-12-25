@@ -1,5 +1,3 @@
-# Mockito
-
 ## Introduction
 
 **Mockito** is a popular Java testing framework used for creating mock objects.  

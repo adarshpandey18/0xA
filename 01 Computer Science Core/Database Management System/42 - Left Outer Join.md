@@ -4,7 +4,21 @@
 - Returns all records from the **left** table and matching records from the **right** table.
 - Fills with `NULL` if there’s no match.
 
-![[left-outer-join-venn-diagram.png|center|300]]
+```mermaid
+flowchart LR
+    subgraph T["Rows in the two tables"]
+        L["Only in Left table"]
+        M["Matching in both"]
+        R["Only in Right table"]
+    end
+    L --> K["✅ In result<br/>Right columns = NULL"]
+    M --> K2["✅ In result<br/>columns from both"]
+    R --> X["❌ Not in result"]
+    classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class L,M,K,K2 green
+    classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
+    class R,X red
+```
 
 ```sql
 SELECT emp.emp_no, emp.e_name, dept.d_name, dept.loc 

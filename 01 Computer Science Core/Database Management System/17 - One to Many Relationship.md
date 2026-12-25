@@ -6,7 +6,24 @@
 ---
 ### **Real-Life Example:**
 **Scenario**: A customer can place multiple orders, but each order belongs to only **one customer**.
-![[one-to-many-relationship-example.png|center]]
+
+```mermaid
+flowchart LR
+    A1(["customer_id"]) --- C["Customer"]
+    A2(["customer_name"]) --- C
+    A3(["customer_city"]) --- C
+    C ---|1| R{"Gives"} ---|M| O["Order"]
+    D(["date"]) --- R
+    O --- B1(["order_id"])
+    O --- B2(["order_item"])
+    O --- B3(["order_cost"])
+    classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    class C,O blue
+    classDef amber fill:#fef3c7,stroke:#d97706,color:#78350f
+    class R amber
+    classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class A1,A2,A3,B1,B2,B3,D green
+```
 
 ---
 

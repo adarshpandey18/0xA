@@ -6,7 +6,16 @@
 
 - JDBC facilitates database connectivity, allowing applications to execute SQL queries and manage data in a **platform-independent manner**. It is a part of the **Java Development Kit (JDK)**.
 
-![[JDBC_Introduction.png|center]]
+```mermaid
+flowchart LR
+    DB[("Database")] <-->|JDBC| A["🌐 Application"] <--> U["👤 User"]
+    classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    class DB blue
+    classDef amber fill:#fef3c7,stroke:#d97706,color:#78350f
+    class A amber
+    classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class U green
+```
 
 ---
 

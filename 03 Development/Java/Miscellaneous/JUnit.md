@@ -117,7 +117,18 @@ public class CalcTest {
 ## Assertions
 Verification between **expected** and **actual** result.
 
-![[assertions.png]]
+```mermaid
+flowchart LR
+    Q{"Expected ==<br/>Actual output?"}
+    Q -->|Yes| P["✅ Test case passes"]
+    Q -->|No| F["❌ Test case fails"]
+    classDef amber fill:#fef3c7,stroke:#d97706,color:#78350f
+    class Q amber
+    classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class P green
+    classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
+    class F red
+```
 
 
 ---

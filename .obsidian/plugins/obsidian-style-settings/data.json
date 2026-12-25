@@ -16,5 +16,12 @@
   "shiba-theme-settings@@shib-custom-vault-folder-toggle-options": "shib-custom-vault-folder-folder-icon",
   "shiba-theme-settings@@shib-layout-select": "shib-default-layout",
   "shiba-theme-settings@@translucent-pane-style-settings": "shib-setting-default-frosted-glass",
-  "shiba-theme-settings@@panel-page-opacity": 0.2
+  "shiba-theme-settings@@panel-page-opacity": 0.2,
+  "obsidian-velocity@@ss-section-news": true,
+  "obsidian-velocity@@color-highlight-rgb": "var(--highlight-red-rgb)",
+  "obsidian-velocity@@enable-special-text": true,
+  "obsidian-velocity@@enable-special-code": true,
+  "obsidian-velocity@@override-default-font": true,
+  "obsidian-velocity@@switch-edit-icons": false,
+  "obsidian-velocity-config@@enable-dim-img": false
 }

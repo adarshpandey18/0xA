@@ -5,7 +5,14 @@ A **one-to-one relationship** exists when **one entity** in a table is **associa
 
 ### **Example:**
 
-![[one-to-one-relationship-example.png|center]]
+```mermaid
+flowchart LR
+    E["Employee"] ---|1| R{"Works"} ---|1| D["Department"]
+    classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    class E,D blue
+    classDef amber fill:#fef3c7,stroke:#d97706,color:#78350f
+    class R amber
+```
 
 #### **Employee Table** (Primary Key: `employee_id`)
 

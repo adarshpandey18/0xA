@@ -1,6 +1,20 @@
 # Data Independence
 
-![[data-independence-in-3-schema-architecture.png|center|400]]
+```mermaid
+flowchart TB
+    U["👤 user 1, user 2 ... user N"] --- V["View Level"]
+    V <-->|Logical Data Independence| CS["Conceptual Schema"]
+    CS <-->|Physical Data Independence| PS["Physical Schema"]
+    PS <--> DB[("Database (Disk)")]
+    classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    class U,V blue
+    classDef violet fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    class CS violet
+    classDef amber fill:#fef3c7,stroke:#d97706,color:#78350f
+    class PS amber
+    classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class DB green
+```
 
 ## **Goal:**
 To allow changes in one level of the database schema without affecting other levels — ensuring **data abstraction** and minimizing the impact of changes.

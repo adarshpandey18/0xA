@@ -23,6 +23,14 @@ The **Entity-Relationship (ER) Model** is used for the **logical representation 
 ---
 
 ### Example :
-![[example-er-model.png|center]]
+
+```mermaid
+flowchart LR
+    S["Student"] --- R{"Study"} --- C["Course"]
+    classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    class S,C blue
+    classDef amber fill:#fef3c7,stroke:#d97706,color:#78350f
+    class R amber
+```
 
 ---

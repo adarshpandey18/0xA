@@ -7,7 +7,15 @@ A **many-to-many relationship** exists when:
 ---
 ### **Real-Life Example:**
 **Scenario**: Many students can enroll in many courses, and each course can have many students.
-![[many-to-many-realtionship-example.png]]
+
+```mermaid
+flowchart LR
+    S["Student"] ---|M| R{"Study"} ---|N| C["Course"]
+    classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    class S,C blue
+    classDef amber fill:#fef3c7,stroke:#d97706,color:#78350f
+    class R amber
+```
 
 ---
 ### **Entity Tables:**

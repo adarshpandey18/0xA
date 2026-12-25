@@ -1,4 +1,26 @@
-![[clean-architecture-flow.png]]
+```mermaid
+flowchart BT
+    API(["☁️ API"]) -->|Raw data| RDS["<b>Data</b><br/>Remote Data Sources"]
+    DB[("DB")] -->|Raw data| LDS["<b>Data</b><br/>Local Data Sources"]
+    DEV["📱 Device<br/>Location..."] -->|Raw data| LDS
+    RDS -->|Models| REPO["<b>Domain and Data</b><br/>Repositories"]
+    LDS -->|Models| REPO
+    REPO -->|Entities| UC["<b>Domain</b><br/>Use Cases"]
+    UC --> PL["<b>Presentation</b><br/>Presentation Logic Holders<br/>BLoC, ChangeNotifier ..."]
+    PL --> W["<b>Presentation</b><br/>Widgets"]
+    classDef violet fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    class API,DB,DEV violet
+    classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class RDS,LDS green
+    classDef amber fill:#fef3c7,stroke:#d97706,color:#78350f
+    class REPO amber
+    classDef red fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
+    class UC red
+    classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    class PL,W blue
+```
+
+> Arrows show the **data flow** (upwards). The **call flow** goes the other way: Widgets → data sources.
 
 ## **3 Main Components of Clean Architecture**
 

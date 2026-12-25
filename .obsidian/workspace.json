@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "c06d596fa53e30ef",
+        "id": "57b94e273a09f827",
         "type": "tabs",
         "children": [
           {
-            "id": "6743950765ef99d6",
+            "id": "3b395e5e9a6d75b4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03 Development/Java/Miscellaneous/JUnit.md",
+                "file": "03 Development/Java/Miscellaneous/Java Memory Management.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "JUnit"
+              "title": "Java Memory Management"
             }
           }
         ]
@@ -33,7 +33,6 @@
       {
         "id": "a8cc4cc21d089453",
         "type": "tabs",
-        "dimension": 40.87061668681983,
         "children": [
           {
             "id": "d867bd8e0abb0148",
@@ -79,14 +78,7 @@
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
-          }
-        ]
-      },
-      {
-        "id": "8570ebb6ee123ce6",
-        "type": "tabs",
-        "dimension": 59.12938331318017,
-        "children": [
+          },
           {
             "id": "f5ad112a021657ab",
             "type": "leaf",
@@ -166,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "03 Development/Java/Miscellaneous/JUnit.md",
+                "file": "03 Development/Java/Miscellaneous/Java Memory Management.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -212,47 +204,52 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "6743950765ef99d6",
+  "active": "3b395e5e9a6d75b4",
   "lastOpenFiles": [
-    "03 Development/Java/Miscellaneous/JDBC.md",
-    "01 Computer Science Core/LLD/SOLID Principles/Single Responsibility Principle (SRP).md",
-    "01 Computer Science Core/LLD/SOLID Principles/Open Closed Principle (OCP).md",
-    "01 Computer Science Core/LLD/SOLID Principles/Liskov Subsition Principle (LSP).md",
-    "01 Computer Science Core/LLD/SOLID Principles/Interface Segregation Principle (ISP).md",
-    "01 Computer Science Core/LLD/SOLID Principles/Dependency Inversion Principle (DIP).md",
-    "03 Development/Java/Miscellaneous/JUnit.md",
-    "03 Development/Java/Build Tool/Maven.md",
-    "01 Computer Science Core/LLD/Design Patterns/Creational Design Patterns/Builder Design Pattern.md",
-    "01 Computer Science Core/LLD/Design Patterns/Creational Design Patterns/Factory Design Pattern.md",
-    "01 Computer Science Core/LLD/Design Patterns/Creational Design Patterns",
-    "01 Computer Science Core/LLD/Design Patterns",
-    "01 Computer Science Core/LLD/SOLID Principles",
-    "01 Computer Science Core/LLD",
-    "01 Computer Science Core/System Design/LLD/Guiding Principles/S.O.L.I.D Principles.md",
-    "01 Computer Science Core/System Design/LLD/Design Pattern/Behavioural Design Pattern/Strategy Design Pattern.md",
-    "01 Computer Science Core/System Design/LLD/Design Pattern/Creational Design Pattern/Singleton Design Pattern.md",
-    "00 Templates/Project Template.md",
-    "__Inbox/03 - Remaining.md",
-    "01 Computer Science Core/Database Management System/35 - Cover and Equivalence of Functional Dependencies.md",
-    "03 Development/Miscellaneous/Git/Git - Cheat Sheet .pdf",
-    "03 Development/Miscellaneous/Git/Git - Notes.md",
-    "01 Computer Science Core/System Design/LLD/00 - LLD Checklist.md",
-    "03 Development/Miscellaneous/Git",
-    "03 Development/Docker/Docker.md",
-    "__Inbox/01 - Resource List.md",
+    "03 Development/Java/Miscellaneous/Java Concurrency and Multithreading.md",
+    "03 Development/Java/Miscellaneous/Java Memory Management.md",
+    "04 Aptitude & Reasoning/Logical Reasoning/15 Calendar & Clocks.md",
+    "04 Aptitude & Reasoning/Logical Reasoning/13 Cause & Effect.md",
+    "04 Aptitude & Reasoning/Logical Reasoning/11 Statement & Assumption.md",
+    "04 Aptitude & Reasoning/Logical Reasoning/10 Logical Venn Diagrams.md",
+    "04 Aptitude & Reasoning/Logical Reasoning/08 Seating Arrangement.md",
+    "04 Aptitude & Reasoning/Logical Reasoning/05 Direction Sense.md",
+    "04 Aptitude & Reasoning/Logical Reasoning/04 Blood Relations.md",
+    "04 Aptitude & Reasoning/Logical Reasoning/01 Number Series.md",
+    "04 Aptitude & Reasoning/Quantitative/05 Percentage.md",
+    "04 Aptitude & Reasoning/Quantitative/02 HCF & LCM.md",
+    "04 Aptitude & Reasoning/Quantitative/01 Number System.md",
+    "04 Aptitude & Reasoning/Verbal/03 Reading Comprehension.md",
+    "04 Aptitude & Reasoning/Verbal/04 Sentence Correction.md",
+    "04 Aptitude & Reasoning/Verbal/01 Synonyms & Antonyms.md",
+    "04 Aptitude & Reasoning/Logical Reasoning/14 Ranking & Order.md",
+    "04 Aptitude & Reasoning/Logical Reasoning/06 Syllogism.md",
+    "06 Resources/Development/Java/Spring Boot/1/1.1/spring-framework-architecture.png",
+    "06 Resources/Development/Java/Spring Boot/1/1.1",
+    "06 Resources/Development/Java/Spring Boot/1",
+    "06 Resources/Development/Java/Spring Boot",
+    "06 Resources/Development/Java/Build Tool/Maven/maven-lifecycle.png",
+    "03 Development/Java/Spring Boot/03. Hibernate and Spring Boot Data JPA/3.3 Spring Data JPA & Dynamic Query Methods.md",
+    "03 Development/Java/Spring Boot/03. Hibernate and Spring Boot Data JPA/3.2 Hibernate & JPA.md",
+    "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.3 Persistence Layer (Repository) & JPA.md",
+    "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.1 Spring Boot Web.md",
+    "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.7 Maven Build Tool.md",
+    "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.1 Introduction to Spring & Spring Boot.md",
+    "03 Development/Java/Miscellaneous/Stream.md",
     "03 Development/Java/Miscellaneous/Mockito.md",
-    "03 Development/Java/Spring Boot/05. Spring Security/5.7 Authenticating requests using JWT.md",
-    "03 Development/Java/Spring Boot/06. Spring Security/6.5 Granular Authorization with Authority.md",
-    "03 Development/Java/Spring Boot/05. Spring Security/5.1 Security Attacks.md",
-    "03 Development/Java/Spring Boot/04. Production-Ready Spring Boot Features/4.7 OpenAPI & Swagger.md",
-    "03 Development/Java/Spring Boot/04. Production-Ready Spring Boot Features/4.5 Logging.md",
-    "03 Development/Java/Java Language Notes/03. Introduction to Java.pdf",
-    "03 Development/Java/Java Language Notes/20. Linked List.pdf",
-    "03 Development/Java/Java Language Notes/21. Stack.pdf",
-    "03 Development/Java/Java Language Notes/22. Queue.pdf",
-    "06 Resources/Computer Science Core/System Design/LLD/S.O.L.I.D Principles/liskov-substituion-principle-violation.e06e64c2.webp",
     "06 Resources/Computer Science Core/System Design/LLD/S.O.L.I.D Principles/liskov-substituion-principle.271e3233.webp",
+    "06 Resources/Computer Science Core/System Design/LLD/S.O.L.I.D Principles/liskov-substituion-principle-violation.e06e64c2.webp",
     "06 Resources/Computer Science Core/System Design/LLD/S.O.L.I.D Principles/class-with-multiple-responsibility.png",
+    "06 Resources/Computer Science Core/DBMS/04/3-tier-architecture.png",
+    "06 Resources/Computer Science Core/DBMS/04/2-tier-architecture.png",
+    "06 Resources/Computer Science Core/DBMS/03/Server-getting-accessed-by-mulitple-user.png",
+    "02 DSA & Problem Solving/06 Interview Prep",
+    "02 DSA & Problem Solving/05 Dynamic Programming",
+    "02 DSA & Problem Solving/03 Algorithms/03 Graph",
+    "02 DSA & Problem Solving/03 Algorithms/04 String",
+    "02 DSA & Problem Solving/02 Data Structures",
+    "02 DSA & Problem Solving/01 Basics",
+    "02 DSA & Problem Solving/04 Patterns & Technique",
     "06 Resources/Computer Science Core/System Design/LLD/04/package-structure.png",
     "01 Computer Science Core/System Design/LLD/Untitled.canvas"
   ]

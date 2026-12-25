@@ -1,6 +1,30 @@
 # 3 Schema Architecture 
 
-![[3-schema-architecture.png|center|500]]
+```mermaid
+flowchart TB
+    subgraph V["View Level"]
+        E1["External Schema<br/>User 1, ex. Student"]
+        E2["External Schema<br/>User 2, ex. Professor"]
+        E3["External Schema"]
+    end
+    CS["<b>Logical Level</b><br/>Conceptual Schema"]
+    PS["<b>Physical Level</b><br/>Physical Schema"]
+    DB[("Database (Disk)")]
+    E1 <--> CS
+    E2 <--> CS
+    E3 <--> CS
+    CS <--> PS
+    PS <--> DB
+    classDef blue fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    class E1,E2,E3 blue
+    classDef violet fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    class CS violet
+    classDef amber fill:#fef3c7,stroke:#d97706,color:#78350f
+    class PS amber
+    classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class DB green
+```
+
 ## **Main Goal: Data Independence**
 - Users should **not interact directly with the data**.
 - **Data Abstraction** hides implementation details such as:

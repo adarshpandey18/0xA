@@ -8,7 +8,13 @@
     An attribute that can hold **multiple values** for a single entity.  
     **Example**: `mobileNo`, `emailAddresses`  
     **Notation**: Represented using a **double oval** in ER diagrams.
-	![[multi-valued-attribute-annotation.png|center|200]]
+
+	```mermaid
+	flowchart LR
+	    A((("emailAddress")))
+	    classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+	    class A green
+	```
     
 
 ---
@@ -23,7 +29,17 @@
     Can be **divided into smaller sub-attributes**.  
     **Example**: `name` → `firstName`, `middleName`, `lastName`  
     **Notation**: Main attribute is connected to sub-attributes with lines.
-	![[composite-attributes-annotation.png|center|350]]
+
+	```mermaid
+	flowchart TB
+	    F(["firstName"]) --- N(["name"])
+	    M(["middleName"]) --- N
+	    L(["lastName"]) --- N
+	    classDef green fill:#dcfce7,stroke:#16a34a,color:#14532d
+	    class F,M,L green
+	    classDef violet fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+	    class N violet
+	```
     
 
 ---
@@ -38,7 +54,12 @@
     The attribute that is **calculated from stored attributes**.  
     **Example**: `age` (derived from DOB and current date)  
     **Notation**: Represented using a **dashed (dotted) oval**.
-	![[derived-attribute-annotation.png|center|200]]
+
+	```mermaid
+	flowchart LR
+	    A(("age"))
+	    style A fill:#dcfce7,stroke:#16a34a,color:#14532d,stroke-width:2px,stroke-dasharray:5 5
+	```
     
     
 
