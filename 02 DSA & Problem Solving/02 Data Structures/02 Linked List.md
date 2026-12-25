@@ -16,7 +16,7 @@ flowchart LR
 ## 4 Tools for Almost Every Problem ⭐
 
 1. **Dummy node:** a fake node before the head. No special case for the head.
-2. **Slow and fast pointers:** middle, cycle → [[03. Floyd's Cycle Detection Algorithm]]
+2. **Slow and fast pointers:** middle, cycle → [[03 Floyd's Cycle Detection Algorithm]]
 3. **Reverse:** three pointers: `prev`, `current`, `next`.
 4. **Gap of n:** move one pointer `n` steps first → nth node from the end.
 

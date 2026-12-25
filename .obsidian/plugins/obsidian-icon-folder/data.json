@@ -20,7 +20,7 @@
       "bottom": 0,
       "left": 0
     },
-    "iconInTabsEnabled": false,
+    "iconInTabsEnabled": true,
     "iconInTitleEnabled": true,
     "iconInTitlePosition": "above",
     "iconInFrontmatterEnabled": false,
@@ -34,50 +34,296 @@
     "debugMode": false,
     "useInternalPlugins": true
   },
-  "00 Templates": "LiSettings",
-  "01 Computer Science Core": "LiBrainCircuit",
-  "01 Computer Science Core/Computer Networks": "LiNetwork",
-  "01 Computer Science Core/Database Management System": "LiDatabase",
-  "01 Computer Science Core/Operating System": "LiComputer",
-  "02 DSA & Problem Solving": "LiFileQuestion",
-  "03 Development": "LiConstruction",
-  "03 Development/Flutter": "LiSmartphone",
-  "03 Development/Java": "LiCoffee",
-  "03 Development/Projects": "LiFolder",
-  "04 Aptitude & Reasoning": "LiPenLine",
-  "06 Placement Prep/Company-Wise Prep": "LiBuilding2",
-  "06 Placement Prep/Technical Interview Q&A": "LiTerminal",
-  "04 Aptitude & Reasoning/Verbal": "🗣",
-  "04 Aptitude & Reasoning/Quantitative": "LiPenTool",
-  "04 Aptitude & Reasoning/Logical Reasoning": "LiBrainCog",
-  "03 Development/Miscellaneous": "LiGalleryVerticalEnd",
-  "03 Development/Database": "LiDatabase",
-  "03 Development/Java/Spring": "LiLeaf",
-  "03 Development/Java/Java Language Notes": "LiLanguages",
-  "03 Development/Java/Design Patterns": "〰",
-  "03 Development/Database/Relational Database": "LiTable",
-  "03 Development/Database/Non-Relational Database": "LiFileJson2",
-  "03 Development/Flutter/State Management": "LiBox",
-  "03 Development/Flutter/Architecture & Principle": "LiDistributeSpaceVertical",
-  "03 Development/Flutter/routes": "LiNavigation",
-  "03 Development/Java/Spring Boot": "LiLeaf",
-  "03 Development/Java/Build Tool": "LiHammer",
-  "03 Development/Java/Miscellaneous": "LiFiles",
-  "__Inbox": "LiTrash",
-  "03 Development/Java/Miscellaneous/JUnit.md": "LiTestTube",
-  "05 Placement Prep": "LiShield",
-  "05 Placement Prep/CV": "LiFile",
-  "05 Placement Prep/HR Questions": "LiPersonStanding",
-  "05 Placement Prep/Tips": "LiLightbulb",
-  "05 Placement Prep/Tips/STAR Format.md": "LiStar",
-  "06 Resources": "LiPictureInPicture",
-  "03 Development/Java/Build Tool/Maven.md": "LiHammer",
-  "03 Development/Java/Miscellaneous/JSoup.md": "LiShovel",
-  "03 Development/Java/Miscellaneous/Stream.md": "LiPanelTopDashed",
-  "03 Development/Docker": "LiContainer",
-  "03 Development/Java/Miscellaneous/Mockito.md": "LiTestTubes",
-  "03 Development/Java/Miscellaneous/JDBC.md": "LiDatabase",
-  "03 Development/Miscellaneous/Git": "LiFolderGit2",
-  "03 Development/Miscellaneous/Git/Git - Notes.md": "LiGitGraph",
-  "03 Development/Miscellaneous/Git/Git - Cheat Sheet .pdf": "LiGitFork"
+  "Home.md": {
+    "iconName": "LiLayoutDashboard",
+    "iconColor": "#a78bfa"
+  },
+  "__Inbox": {
+    "iconName": "LiInbox",
+    "iconColor": "#94a3b8"
+  },
+  "__Inbox/01 - Resource List.md": {
+    "iconName": "LiLibrary",
+    "iconColor": "#94a3b8"
+  },
+  "__Inbox/02 - Remaining.md": {
+    "iconName": "LiListTodo",
+    "iconColor": "#94a3b8"
+  },
+  "__Inbox/03 - Daily Execution Manifesto.md": {
+    "iconName": "LiFlame",
+    "iconColor": "#94a3b8"
+  },
+  "01 Computer Science Core": {
+    "iconName": "LiBrainCircuit",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/Database Management System": {
+    "iconName": "LiDatabase",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/Database Management System/00 - DBMS Index.md": {
+    "iconName": "LiCompass",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/Operating System": {
+    "iconName": "LiCpu",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD": {
+    "iconName": "LiBlocks",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/00 - LLD Index.md": {
+    "iconName": "LiCompass",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/01 Foundations": {
+    "iconName": "LiLayers",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/02 Design Principles": {
+    "iconName": "LiScale",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/02 Design Principles/SOLID Principles": {
+    "iconName": "LiGem",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/03 Design Patterns": {
+    "iconName": "LiPuzzle",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/03 Design Patterns/00 - Pattern Chooser.md": {
+    "iconName": "LiCompass",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/03 Design Patterns/Behavioural Design Patterns": {
+    "iconName": "LiActivity",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/03 Design Patterns/Creational Design Patterns": {
+    "iconName": "LiSprout",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/03 Design Patterns/Structural Design Patterns": {
+    "iconName": "LiComponent",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/04 Concurrency for LLD": {
+    "iconName": "LiSplit",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/05 Real-World Design": {
+    "iconName": "LiGlobe",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/06 Case Studies": {
+    "iconName": "LiBuilding2",
+    "iconColor": "#60a5fa"
+  },
+  "01 Computer Science Core/LLD/07 Interview Prep": {
+    "iconName": "LiMessageCircle",
+    "iconColor": "#60a5fa"
+  },
+  "02 DSA & Problem Solving": {
+    "iconName": "LiBinary",
+    "iconColor": "#f59e0b"
+  },
+  "02 DSA & Problem Solving/00 - DSA Index.md": {
+    "iconName": "LiCompass",
+    "iconColor": "#f59e0b"
+  },
+  "02 DSA & Problem Solving/01 Basics": {
+    "iconName": "LiSprout",
+    "iconColor": "#f59e0b"
+  },
+  "02 DSA & Problem Solving/02 Data Structures": {
+    "iconName": "LiBoxes",
+    "iconColor": "#f59e0b"
+  },
+  "02 DSA & Problem Solving/03 Algorithms": {
+    "iconName": "LiWorkflow",
+    "iconColor": "#f59e0b"
+  },
+  "02 DSA & Problem Solving/03 Algorithms/01 Searching": {
+    "iconName": "LiSearch",
+    "iconColor": "#f59e0b"
+  },
+  "02 DSA & Problem Solving/03 Algorithms/02 Sorting": {
+    "iconName": "LiArrowUpDown",
+    "iconColor": "#f59e0b"
+  },
+  "02 DSA & Problem Solving/03 Algorithms/03 Graph": {
+    "iconName": "LiShare2",
+    "iconColor": "#f59e0b"
+  },
+  "02 DSA & Problem Solving/03 Algorithms/04 String": {
+    "iconName": "LiType",
+    "iconColor": "#f59e0b"
+  },
+  "02 DSA & Problem Solving/04 Patterns & Techniques": {
+    "iconName": "LiPuzzle",
+    "iconColor": "#f59e0b"
+  },
+  "02 DSA & Problem Solving/05 Dynamic Programming": {
+    "iconName": "LiLayers",
+    "iconColor": "#f59e0b"
+  },
+  "02 DSA & Problem Solving/06 Interview Prep": {
+    "iconName": "LiMessageCircle",
+    "iconColor": "#f59e0b"
+  },
+  "03 Development": {
+    "iconName": "LiConstruction",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Database": {
+    "iconName": "LiDatabase",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Database/Relational Database": {
+    "iconName": "LiTable",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Database/Non-Relational Database": {
+    "iconName": "LiFileJson2",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Docker": {
+    "iconName": "LiContainer",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Flutter": {
+    "iconName": "LiSmartphone",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Flutter/Architecture & Principle": {
+    "iconName": "LiLayers",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Flutter/Routes": {
+    "iconName": "LiNavigation",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Flutter/State Management": {
+    "iconName": "LiBox",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java": {
+    "iconName": "LiCoffee",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Build Tool": {
+    "iconName": "LiHammer",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Build Tool/Maven.md": {
+    "iconName": "LiHammer",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Java Language Notes": {
+    "iconName": "LiBookOpen",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Miscellaneous": {
+    "iconName": "LiFiles",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Miscellaneous/JDBC.md": {
+    "iconName": "LiDatabase",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Miscellaneous/JSoup.md": {
+    "iconName": "LiShovel",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Miscellaneous/JUnit.md": {
+    "iconName": "LiTestTube",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Miscellaneous/Mockito.md": {
+    "iconName": "LiTestTubes",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Miscellaneous/Stream.md": {
+    "iconName": "LiWaves",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Miscellaneous/Java Concurrency and Multithreading.md": {
+    "iconName": "LiSplit",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Miscellaneous/Java Memory Management.md": {
+    "iconName": "LiMemoryStick",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Spring Boot": {
+    "iconName": "LiLeaf",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Spring Boot/00 - Spring Boot Index.md": {
+    "iconName": "LiCompass",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot": {
+    "iconName": "LiSprout",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs": {
+    "iconName": "LiGlobe",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Spring Boot/03. Hibernate and Spring Boot Data JPA": {
+    "iconName": "LiDatabase",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Spring Boot/04. Production-Ready Spring Boot Features": {
+    "iconName": "LiRocket",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Spring Boot/05. Spring Security": {
+    "iconName": "LiLock",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Java/Spring Boot/06. Advanced Spring Security": {
+    "iconName": "LiShieldCheck",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Miscellaneous": {
+    "iconName": "LiWrench",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Miscellaneous/Git": {
+    "iconName": "LiFolderGit2",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Miscellaneous/Git/Git - Notes.md": {
+    "iconName": "LiGitGraph",
+    "iconColor": "#34d399"
+  },
+  "03 Development/Miscellaneous/Git/Git - Cheat Sheet.pdf": {
+    "iconName": "LiGitFork",
+    "iconColor": "#34d399"
+  },
+  "04 Placement Prep": {
+    "iconName": "LiTarget",
+    "iconColor": "#f472b6"
+  },
+  "04 Placement Prep/HR Questions": {
+    "iconName": "LiUsers",
+    "iconColor": "#f472b6"
+  },
+  "04 Placement Prep/Tips": {
+    "iconName": "LiLightbulb",
+    "iconColor": "#f472b6"
+  },
+  "04 Placement Prep/Tips/STAR Format.md": {
+    "iconName": "LiStar",
+    "iconColor": "#f472b6"
+  },
+  "05 Resources": {
+    "iconName": "LiImage",
+    "iconColor": "#22d3ee"
+  }
 }

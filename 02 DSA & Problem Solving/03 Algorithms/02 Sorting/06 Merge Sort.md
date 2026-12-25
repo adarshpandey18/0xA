@@ -62,7 +62,7 @@ public class Main {
 
 - Need a stable sort, or a sure $O(n \log n)$
 - **Linked list** sort (no index needed)
-- Count pairs while merging. See [[13. Divide and Conquer]].
+- Count pairs while merging. See [[13 Divide and Conquer]].
 
 ## Practice
 

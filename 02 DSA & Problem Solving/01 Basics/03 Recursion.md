@@ -77,7 +77,7 @@ Disk 1: B -> C
 |---|---|
 |One call|Factorial, linked list|
 |Two calls|Tree, merge sort, Fibonacci|
-|Loop of calls|[[09. Backtracking]]|
+|Loop of calls|[[09 Backtracking]]|
 
 ## Common Mistakes
 

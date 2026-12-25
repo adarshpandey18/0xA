@@ -11,7 +11,7 @@
 
 ## When to Use (signals)
 
-- "Top K", "K largest", "K closest" → [[11. Top K & Two Heaps]]
+- "Top K", "K largest", "K closest" → [[11 Top K & Two Heaps]]
 - "Merge K sorted"
 - Always take the smallest next: Dijkstra, scheduling
 - Median of a stream → two heaps

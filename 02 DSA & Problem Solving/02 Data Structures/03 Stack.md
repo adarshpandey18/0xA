@@ -9,7 +9,7 @@
 
 - Matching brackets or tags
 - Undo, back button
-- "Nearest greater / smaller" → [[06. Monotonic Stack & Queue]]
+- "Nearest greater / smaller" → [[06 Monotonic Stack & Queue]]
 - Nested things: `3[a2[b]]`
 - Turning recursion into a loop
 

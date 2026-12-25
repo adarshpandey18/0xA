@@ -1,4 +1,4 @@
-## Read : [[14. Bitwise Operators .pdf]]
+## Read : [[14. Bitwise Operators.pdf]]
 
 **Definition:** Bit manipulation works directly on the 0s and 1s of a number. It is fast and uses little memory.
 

@@ -29,7 +29,7 @@
 
 - **Can a compare-based sort be faster than $O(n \log n)$ in the worst case?** No. This is proven.
 - **Why is quick sort often faster than merge sort?** It works inside the same array, so it uses the CPU cache well and needs little extra memory.
-- **How to sort a file bigger than memory?** Sort small parts, save them, then merge them with a heap ([[12. K-Way Merge]]). This is external sort.
+- **How to sort a file bigger than memory?** Sort small parts, save them, then merge them with a heap ([[12 K-Way Merge]]). This is external sort.
 
 ## Custom Order Practice
 

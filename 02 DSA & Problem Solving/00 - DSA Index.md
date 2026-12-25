@@ -1,7 +1,4 @@
-**Start here.** Tick a topic only when you can **explain it and code it without looking**.
 
-- Plan: [[06 DSA Study Plan]] · Problems: [[03 DSA Problem List]] · Stuck? [[02 Pattern Finder]]
-- To run an example: copy it into `Main.java`, then run `javac Main.java` and `java Main` (Java 17 or newer).
 
 ```mermaid
 flowchart LR
@@ -68,21 +65,21 @@ flowchart LR
 - [ ] [[01 Pattern Matching (KMP, Z, Rabin-Karp)]]
 - [ ] [[02 Palindromes & Manacher]]
 
-## 04 Patterns & Technique
+## 04 Patterns & Techniques
 
-- [ ] ⭐ [[01. Two Pointers]]
-- [ ] ⭐ [[02. Sliding Window]]
-- [ ] ⭐ [[03. Floyd's Cycle Detection Algorithm]]
-- [ ] ⭐ [[04. Prefix Sum & Difference Array]]
-- [ ] ⭐ [[05. Kadane's Algorithm]]
-- [ ] ⭐ [[06. Monotonic Stack & Queue]]
-- [ ] ⭐ [[07. Merge Intervals]]
-- [ ] [[08. Matrix]]
-- [ ] ⭐ [[09. Backtracking]]
-- [ ] ⭐ [[10. Greedy]]
-- [ ] ⭐ [[11. Top K & Two Heaps]]
-- [ ] [[12. K-Way Merge]]
-- [ ] [[13. Divide and Conquer]]
+- [ ] ⭐ [[01 Two Pointers]]
+- [ ] ⭐ [[02 Sliding Window]]
+- [ ] ⭐ [[03 Floyd's Cycle Detection Algorithm]]
+- [ ] ⭐ [[04 Prefix Sum & Difference Array]]
+- [ ] ⭐ [[05 Kadane's Algorithm]]
+- [ ] ⭐ [[06 Monotonic Stack & Queue]]
+- [ ] ⭐ [[07 Merge Intervals]]
+- [ ] [[08 Matrix]]
+- [ ] ⭐ [[09 Backtracking]]
+- [ ] ⭐ [[10 Greedy]]
+- [ ] ⭐ [[11 Top K & Two Heaps]]
+- [ ] [[12 K-Way Merge]]
+- [ ] [[13 Divide and Conquer]]
 
 ## 05 Dynamic Programming
 

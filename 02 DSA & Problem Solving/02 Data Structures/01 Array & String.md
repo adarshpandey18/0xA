@@ -13,11 +13,11 @@
 
 |Problem says|Try|
 |---|---|
-|Sorted, find a pair|[[01. Two Pointers]]|
-|Longest or shortest **subarray / substring**|[[02. Sliding Window]]|
-|Sum of a range, subarray sum = k|[[04. Prefix Sum & Difference Array]]|
-|Maximum subarray sum|[[05. Kadane's Algorithm]]|
-|Next greater / smaller|[[06. Monotonic Stack & Queue]]|
+|Sorted, find a pair|[[01 Two Pointers]]|
+|Longest or shortest **subarray / substring**|[[02 Sliding Window]]|
+|Sum of a range, subarray sum = k|[[04 Prefix Sum & Difference Array]]|
+|Maximum subarray sum|[[05 Kadane's Algorithm]]|
+|Next greater / smaller|[[06 Monotonic Stack & Queue]]|
 |Numbers 1..n, find missing or duplicate|[[04 Cyclic Sort]]|
 |Count or find fast|[[05 Hashing]]|
 

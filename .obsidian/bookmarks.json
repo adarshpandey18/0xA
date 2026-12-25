@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1798226276459,
+      "path": "Home.md",
+      "title": "Home"
+    },
+    {
+      "type": "file",
+      "ctime": 1798226276460,
+      "path": "01 Computer Science Core/Database Management System/00 - DBMS Index.md",
+      "title": "DBMS"
+    },
+    {
+      "type": "file",
+      "ctime": 1798226276461,
+      "path": "01 Computer Science Core/LLD/00 - LLD Index.md",
+      "title": "Low-Level Design"
+    },
+    {
+      "type": "file",
+      "ctime": 1798226276462,
+      "path": "02 DSA & Problem Solving/00 - DSA Index.md",
+      "title": "DSA"
+    },
+    {
+      "type": "file",
+      "ctime": 1798226276463,
+      "path": "03 Development/Java/Spring Boot/00 - Spring Boot Index.md",
+      "title": "Spring Boot"
+    },
+    {
+      "type": "file",
+      "ctime": 1798226276464,
+      "path": "__Inbox/02 - Remaining.md",
+      "title": "Remaining work"
+    }
+  ]
+}

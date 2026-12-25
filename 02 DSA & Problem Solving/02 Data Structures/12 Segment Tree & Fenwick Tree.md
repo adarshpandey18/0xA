@@ -5,7 +5,7 @@
 |Tool|Range query|Update one|Use for|
 |---|---|---|---|
 |Plain array|$O(n)$|$O(1)$|Few queries|
-|[[04. Prefix Sum & Difference Array\|Prefix sum]]|$O(1)$|$O(n)$|No updates|
+|[[04 Prefix Sum & Difference Array\|Prefix sum]]|$O(1)$|$O(n)$|No updates|
 |**Fenwick tree (BIT)**|$O(\log n)$|$O(\log n)$|Sums, short code|
 |**Segment tree**|$O(\log n)$|$O(\log n)$|Sum, min, max, gcd...|
 

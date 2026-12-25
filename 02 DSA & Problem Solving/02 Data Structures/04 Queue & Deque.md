@@ -11,7 +11,7 @@
 
 - Level by level work, shortest path without weights → [[01 BFS & DFS]]
 - Process in arrival order
-- Maximum of each window → deque in [[06. Monotonic Stack & Queue]]
+- Maximum of each window → deque in [[06 Monotonic Stack & Queue]]
 
 ## Implementation
 
