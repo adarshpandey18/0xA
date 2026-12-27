@@ -466,7 +466,7 @@ flowchart LR
 
 *The need for synchronization: two race condition patterns.*
 
-### Pattern 1: check-then-act
+### Pattern 1: **check-then-act**
 
 ```java
 if (value == 0) {
@@ -489,7 +489,7 @@ sequenceDiagram
     Note over T1: prints 11, not 1
 ```
 
-### Pattern 2: read-modify-write
+### Pattern 2: **read-modify-write**
 
 `value++`: is the behaviour just value + 1? True for sequential code, but **not for concurrent** code. It is really three steps:
 

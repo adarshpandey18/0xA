@@ -8,5 +8,6 @@
     "margin": "0",
     "downscalePercent": 100
   },
-  "attachmentFolderPath": "05 Resources"
+  "attachmentFolderPath": "05 Resources",
+  "tabSize": 4
 }

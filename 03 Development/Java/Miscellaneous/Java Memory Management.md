@@ -501,7 +501,6 @@ flowchart LR
 | **Speed** | Very fast | Slower |
 | **Objects** | New objects | Long-lived objects |
 
-==
 
 ---
 

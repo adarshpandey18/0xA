@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "771f56ed8bb3270e",
+        "id": "97617c82b2206dd1",
         "type": "tabs",
         "children": [
           {
-            "id": "f6f8d065bafba914",
+            "id": "983b387d5529328c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 Computer Science Core/LLD/01 Foundations/01 - What is LLD.md",
+                "file": "03 Development/Java/Build Tool/Maven.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "01 - What is LLD"
+              "title": "Maven"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01 Computer Science Core/LLD/01 Foundations/01 - What is LLD.md",
+                "file": "03 Development/Java/Build Tool/Maven.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -192,8 +192,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -207,16 +206,27 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "f6f8d065bafba914",
+  "active": "983b387d5529328c",
   "lastOpenFiles": [
-    "02 DSA & Problem Solving/00 - DSA Index.md",
+    "Java Concurrency and Multithreading.pdf",
+    "03 Development/Java/Build Tool/Maven.md",
+    "03 Development/Java/Miscellaneous/Stream.md",
+    "03 Development/Java/Miscellaneous/Mockito.md",
+    "03 Development/Java/Miscellaneous/JUnit.md",
+    "03 Development/Java/Miscellaneous/JSoup.md",
+    "03 Development/Java/Miscellaneous/JDBC.md",
     "03 Development/Java/Miscellaneous/Java Memory Management.md",
     "03 Development/Java/Miscellaneous/Java Concurrency and Multithreading.md",
+    "03 Development/Flutter/Architecture & Principle/Clean Architecture.md",
+    "03 Development/Miscellaneous/Git/Git - Notes.md",
+    "03 Development/Miscellaneous/Git/Git - Cheat Sheet.pdf",
+    "Home.md",
+    "01 Computer Science Core/LLD/01 Foundations/01 - What is LLD.md",
+    "02 DSA & Problem Solving/00 - DSA Index.md",
     "__Inbox/01 - Resource List.md",
     "05 Resources/Development/Java/Spring Boot/spring-framework-architecture.png",
     "03 Development/Projects/00 Project Ideas.md",
     "03 Development/Projects/01 Real Estate Web App.md",
-    "01 Computer Science Core/LLD/01 Foundations/01 - What is LLD.md",
     "03 Development/Java/Spring Boot/06. Advanced Spring Security/6.6 Security Methods Annotation.md",
     "03 Development/Java/Spring Boot/05. Spring Security/5.8 Spring Security Exception Handling.md",
     "03 Development/Java/Spring Boot/05. Spring Security/5.7 Authenticating requests using JWT.md",
@@ -226,17 +236,7 @@
     "03 Development/Java/Spring Boot/05. Spring Security/5.2 Internal Working of Spring Security.md",
     "03 Development/Java/Spring Boot/04. Production-Ready Spring Boot Features/4.7 OpenAPI & Swagger.md",
     "03 Development/Java/Spring Boot/04. Production-Ready Spring Boot Features/4.6 Spring Boot Actuator.md",
-    "03 Development/Java/Spring Boot/04. Production-Ready Spring Boot Features/4.4 RestClient.md",
-    "03 Development/Java/Spring Boot/04. Production-Ready Spring Boot Features/4.3 Auditing.md",
-    "03 Development/Java/Spring Boot/04. Production-Ready Spring Boot Features/4.2 Spring Boot DevTools.md",
-    "03 Development/Java/Spring Boot/04. Production-Ready Spring Boot Features/4.1 Setup a Basic Spring Boot Project.md",
-    "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.1 Spring Boot Web.md",
-    "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.2 Setting Up Local Environment.md",
-    "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.1 Introduction to Spring & Spring Boot.md",
-    "03 Development/Java/Miscellaneous/Stream.md",
     "03 Development/Java/Java Language Notes/01. Introduction to programming.pdf",
-    "03 Development/Java/Build Tool/Maven.md",
-    "03 Development/Database/Non-Relational Database/MongoDB.md",
     "03 Development/Flutter/Routes",
     "03 Development/Java/Spring Boot/06. Advanced Spring Security",
     "02 DSA & Problem Solving/04 Patterns & Techniques",
@@ -252,8 +252,6 @@
     "05 Resources/Development/Java/Build Tool/Maven",
     "05 Resources/Development/Projects/Real Estate Web App",
     "05 Resources/Development/Java/Spring Boot",
-    "05 Resources/Development/Java/Miscellaneous",
-    "05 Resources/Development/Java/Build Tool",
     "06 Resources/Development/Java/Spring Boot/1/1.1/spring-framework-architecture.png",
     "01 Computer Science Core/System Design/LLD/Untitled.canvas"
   ]
