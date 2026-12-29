@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.6 Auto-Configuration & Spring Boot Internal Flow.md",
+                "file": "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.1 Spring Boot Web.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1.6 Auto-Configuration & Spring Boot Internal Flow"
+              "title": "2.1 Spring Boot Web"
             }
           }
         ]
@@ -171,7 +171,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.6 Auto-Configuration & Spring Boot Internal Flow.md",
+                "file": "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.1 Spring Boot Web.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -217,11 +217,20 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "6dcf79d95a7b92b8",
+  "active": "d867bd8e0abb0148",
   "lastOpenFiles": [
+    "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.2 Presentation Layer (Controller).md",
+    "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.3 Persistence Layer (Repository) & JPA.md",
+    "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.5 PUT, PATCH & DELETE Mappings.md",
+    "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.7 Exception Handling in Spring Boot MVC.md",
+    "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.8 Transforming API Response.md",
+    "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.6 Input Validation.md",
+    "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.4 Business Layer (Service).md",
+    "03 Development/Java/Spring Boot/02. Spring Boot MVC & RESTful APIs/2.1 Spring Boot Web.md",
+    "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.7 Maven Build Tool.md",
+    "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.6 Auto-Configuration & Spring Boot Internal Flow.md",
     "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.5 Spring Boot VS Spring Framework.md",
     "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.4 Dependency Injection.md",
-    "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.6 Auto-Configuration & Spring Boot Internal Flow.md",
     "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.3 Beans.md",
     "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.2 Setting Up Local Environment.md",
     "03 Development/Java/Spring Boot/01. Introduction to Spring & Spring Boot/1.1 Introduction to Spring & Spring Boot.md",
@@ -237,17 +246,8 @@
     "03 Development/Java/Miscellaneous/Java Memory Management.md",
     "03 Development/Java/Miscellaneous/Java Concurrency and Multithreading.md",
     "03 Development/Flutter/Architecture & Principle/Clean Architecture.md",
-    "03 Development/Miscellaneous/Git/Git - Notes.md",
     "03 Development/Miscellaneous/Git/Git - Cheat Sheet.pdf",
-    "Home.md",
-    "02 DSA & Problem Solving/00 - DSA Index.md",
-    "__Inbox/01 - Resource List.md",
     "05 Resources/Development/Java/Spring Boot/spring-framework-architecture.png",
-    "03 Development/Projects/00 Project Ideas.md",
-    "03 Development/Projects/01 Real Estate Web App.md",
-    "03 Development/Java/Spring Boot/06. Advanced Spring Security/6.6 Security Methods Annotation.md",
-    "03 Development/Java/Spring Boot/05. Spring Security/5.8 Spring Security Exception Handling.md",
-    "03 Development/Java/Spring Boot/05. Spring Security/5.7 Authenticating requests using JWT.md",
     "03 Development/Java/Java Language Notes/01. Introduction to programming.pdf",
     "03 Development/Flutter/Routes",
     "03 Development/Java/Spring Boot/06. Advanced Spring Security",
